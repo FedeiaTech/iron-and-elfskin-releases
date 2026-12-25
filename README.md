@@ -4,7 +4,7 @@ Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.1.3-alpha](capturas/v0.1.3-alpha/01-aldea.png)
+![Aldea en la versión 0.1.5-alpha](capturas/v0.1.5-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.1.3-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.1.3-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.1.5-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.1.5-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -70,6 +70,52 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 Los controles táctiles aparecen solos en el celular. En PC se pueden activar desde Opciones > Controls.
 
 ## Versiones
+
+### 0.1.5-alpha (25 de diciembre de 2026)
+
+Llegan los sonidos, los edificios pintados y un terreno con colinas, agua y barro. Esta versión incluye también lo que se preparó como 0.1.4, que no se publicó por separado.
+
+Sonido:
+
+- Efectos para el trabajo, las voces, los animales, los botones y la naturaleza. No hay música.
+- Volumen general, de efectos y de ambiente en las opciones.
+
+Edificios:
+
+- La cabaña del orco, las chozas de los goblins, el almacén, la huerta, el secadero, el puente y la fogata tienen dibujo pintado.
+- Los edificios ocupan su tamaño real y su base se mezcla con los colores del terreno.
+- Lo que tapa al orco se vuelve transparente y conserva su sombra.
+
+Terreno:
+
+- Colinas en capas, como cartón recortado, por las que se puede caminar.
+- Corriente nueva en el río y el arroyo, con espuma en las piedras y hojas que flotan.
+- El arroyo frena y arrastra a quien lo cruza, con salpicaduras en cada paso. En la laguna solo se puede entrar por la orilla.
+- Los pozos de barro ya no cortan el paso: frenan y dejan manchas y huellas al salir. Las de los goblins y los animales chicos son más pequeñas.
+- Los puentes se cruzan de punta a punta y no se puede subir por el costado.
+- Bosque alrededor del mapa y zonas con vegetación propia.
+
+Imagen:
+
+- Los personajes y los edificios toman la luz de la hora y de las fogatas.
+- Desenfoque de maqueta arriba y abajo de la pantalla. Se cambia en Opciones > Graphics y en el celular viene apagado.
+- Sombras más suaves en el celular.
+- Los árboles del borde inferior de la pantalla ya no se ven cortados.
+
+| | |
+|---|---|
+| ![Puente pintado sobre el río](capturas/v0.1.5-alpha/02-puente.png) | ![El orco deja huellas de barro](capturas/v0.1.5-alpha/03-barro.png) |
+| El puente y la corriente del río | Manchas y huellas al salir del barro |
+| ![Orco sobre una colina](capturas/v0.1.5-alpha/04-colina.png) | ![Aldea de noche con la fogata](capturas/v0.1.5-alpha/05-noche.png) |
+| Una colina de tres capas | La aldea a las 23:00 |
+
+Problemas conocidos:
+
+- No se probó en celulares: falta medir el rendimiento, sobre todo con las sombras nuevas, y revisar los paneles con pantalla táctil.
+- El ritmo de la partida no está ajustado: con cuatro goblins cuesta llegar a los edificios avanzados.
+- Los talleres, los animales y las plantas siguen con arte provisorio.
+- Los lobos merodean de noche, pero no atacan.
+- No se puede guardar la partida.
 
 ### 0.1.3-alpha (25 de diciembre de 2026)
 
