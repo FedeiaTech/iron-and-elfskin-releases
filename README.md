@@ -4,7 +4,7 @@ Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.2.0-alpha](capturas/v0.2.0-alpha/01-aldea.png)
+![Aldea en la versión 0.1.1-alpha](capturas/v0.1.1-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.2.0-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.2.0-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.1.1-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.1.1-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -68,7 +68,7 @@ Los controles táctiles aparecen solos en el celular. En PC se pueden activar de
 
 ## Versiones
 
-### 0.2.0-alpha (25 de diciembre de 2026)
+### 0.1.1-alpha (25 de diciembre de 2026)
 
 El orco y la elfa estrenan arte pintado, y el día tiene horario.
 
@@ -85,11 +85,11 @@ El orco y la elfa estrenan arte pintado, y el día tiene horario.
 
 | | |
 |---|---|
-| ![La elfa juega con un conejo](capturas/v0.2.0-alpha/02-elfa.png) | ![El orco choca a la elfa](capturas/v0.2.0-alpha/03-choque.png) |
+| ![La elfa juega con un conejo](capturas/v0.1.1-alpha/02-elfa.png) | ![El orco choca a la elfa](capturas/v0.1.1-alpha/03-choque.png) |
 | La elfa juega con un conejo | El orco la choca y ella se queja |
-| ![Fogata y base encendidas de noche](capturas/v0.2.0-alpha/04-fogata.png) | ![Almacén por construir, en verde](capturas/v0.2.0-alpha/05-construir.png) |
+| ![Fogata y base encendidas de noche](capturas/v0.1.1-alpha/04-fogata.png) | ![Almacén por construir, en verde](capturas/v0.1.1-alpha/05-construir.png) |
 | De noche, la fogata y la base para dormir | Un almacén en un lugar permitido |
-| ![Construcción en rojo con controles táctiles](capturas/v0.2.0-alpha/06-movil.png) | |
+| ![Construcción en rojo con controles táctiles](capturas/v0.1.1-alpha/06-movil.png) | |
 | En el celular, un lugar demasiado cerca de un árbol | |
 
 Problemas conocidos:
