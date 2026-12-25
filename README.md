@@ -1,10 +1,10 @@
 # Iron & Elfskin
 
-Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con personajes de papel recortado. Controlas a un orco capataz que dirige a una cuadrilla de goblins: talan árboles, recogen bayas, cazan conejos y jabalíes, construyen la aldea y llevan todo al almacén. Cada noche llega el Jefe de Guerra a cobrar su tributo.
+Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con personajes de papel recortado. Controlas a un orco capataz que dirige a una cuadrilla de goblins: talan árboles, cavan piedra, cazan, aprenden oficios, construyen la aldea y fabrican lo que hace falta. Cada noche llega el Jefe de Guerra a cobrar su tributo.
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.1.1-alpha](capturas/v0.1.1-alpha/01-aldea.png)
+![Aldea en la versión 0.1.3-alpha](capturas/v0.1.3-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.1.1-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.1.1-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.1.3-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.1.3-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -30,6 +30,9 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 - Al atardecer los goblins terminan lo que estaban haciendo y vuelven a la choza.
 - A las 22:00 el orco empieza a cansarse y se enciende una base en la puerta de su cabaña. Písala para terminar el día. Si a medianoche está lejos, duerme mal donde lo agarre el sueño.
 - Al construir, el edificio ocupa varios casilleros. En verde se puede, en rojo hay algo demasiado cerca.
+- Al hacer clic en un taller se abre su panel. Ahí eliges qué fabricar: una vez, cinco o sin parar. Los materiales salen del almacén y un goblin lleva el resultado de vuelta.
+- Con una escuela construida, el panel de cada goblin permite mandarlo a estudiar. Pasa un día entero sin trabajar y vuelve con un oficio.
+- Si ves un duende saliendo de atrás de una roca, va por tu almacén. El grito del orco o un empujón le hacen soltar lo que robó.
 - Cuando termina el día se paga el tributo y se elige una mejora para el día siguiente. Si no pagas tres veces, pierdes.
 
 ## Controles
@@ -67,6 +70,44 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 Los controles táctiles aparecen solos en el celular. En PC se pueden activar desde Opciones > Controls.
 
 ## Versiones
+
+### 0.1.3-alpha (25 de diciembre de 2026)
+
+La aldea ahora está en un bosque con río y produce sus propios materiales. Esta versión incluye también lo que se preparó como 0.1.2, que no se publicó por separado.
+
+Bosque:
+
+- Río, arroyo y laguna con agua en movimiento. El río se cruza por el puente y el arroyo se puede vadear.
+- Pinos, robles, abedules, manzanos y árboles secos para talar. También hay cantera, escombros, arcilla y hierro.
+- Cuervos, trepadores azules y colirrojos que llegan, se posan y se van.
+- Ciervos y faisanes para cazar. Los goblins tiran lanzas, salvo contra el jabalí, al que enfrentan con la lanza en la mano.
+- Duendes que salen de atrás de una roca para robar del almacén.
+- Hojas que caen, mariposas, luciérnagas y humo en las chozas.
+
+Aldea:
+
+- 22 edificios nuevos, entre talleres, cocina, molino, huerta, muelle, taberna, curandero y torre de vigilancia.
+- Cadenas de producción: por ejemplo, el trigo se muele y con la harina se hace pan.
+- Por la mañana los goblins desayunan y se reparten herramientas, ropa y mochilas si hay en el almacén.
+- Escuela con ocho oficios: leñador, cantero, cazador, recolector, constructor, cargador, artesano y guardia. Cada uno lleva su sombrero.
+- La choza goblin suma un goblin nuevo al terminarla. Ahora también cuesta comida.
+
+| | |
+|---|---|
+| ![Río con puente](capturas/v0.1.3-alpha/02-rio.png) | ![Goblin cazador apunta a un ciervo](capturas/v0.1.3-alpha/03-caza.png) |
+| El río, el arroyo y el puente | Un cazador apunta a un ciervo |
+| ![Panel del aserradero](capturas/v0.1.3-alpha/04-produccion.png) | ![Goblins con sombreros de oficio](capturas/v0.1.3-alpha/05-oficios.png) |
+| El aserradero con un pedido de tablones | Los ocho oficios |
+| ![Panel de construcción](capturas/v0.1.3-alpha/06-construir.png) | |
+| Edificios de servicios en el panel de construcción | |
+
+Problemas conocidos:
+
+- El ritmo de la partida no está ajustado: con cuatro goblins cuesta llegar a los edificios avanzados.
+- Los paneles nuevos no se probaron en pantallas táctiles.
+- Los edificios, los animales y las plantas siguen con arte provisorio.
+- No se puede guardar la partida y todavía no hay sonido.
+- No está medido el rendimiento en celulares.
 
 ### 0.1.1-alpha (25 de diciembre de 2026)
 
