@@ -4,7 +4,7 @@ Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.1.0-alpha](capturas/v0.1.0-alpha/01-aldea.png)
+![Aldea en la versión 0.2.0-alpha](capturas/v0.2.0-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.1.0-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.1.0-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.2.0-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.2.0-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -28,7 +28,9 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 - Los goblins a veces se duermen o se quedan charlando con la elfa. El grito del orco los pone a trabajar de nuevo.
 - Al hacer clic en un goblin se abre su panel. La flecha lo manda a un lugar o a una tarea concreta. El corazón lo empareja con un goblin del otro sexo: se encuentran bajo un corazón y al día siguiente nace un bebé, que a la mañana siguiente ya es adulto.
 - Al atardecer los goblins terminan lo que estaban haciendo y vuelven a la choza.
-- De noche se paga el tributo y se elige una mejora para el día siguiente. Si no pagas tres veces, pierdes.
+- A las 22:00 el orco empieza a cansarse y se enciende una base en la puerta de su cabaña. Písala para terminar el día. Si a medianoche está lejos, duerme mal donde lo agarre el sueño.
+- Al construir, el edificio ocupa varios casilleros. En verde se puede, en rojo hay algo demasiado cerca.
+- Cuando termina el día se paga el tributo y se elige una mejora para el día siguiente. Si no pagas tres veces, pierdes.
 
 ## Controles
 
@@ -60,10 +62,42 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 | Dejar una tarea en el suelo | Mantener apretado medio segundo |
 | Zoom | Pellizcar |
 | Mover la vista | Arrastrar con dos dedos |
+| Ubicar un edificio | Tocar o arrastrar, y confirmar con Build |
 
 Los controles táctiles aparecen solos en el celular. En PC se pueden activar desde Opciones > Controls.
 
 ## Versiones
+
+### 0.2.0-alpha (25 de diciembre de 2026)
+
+El orco y la elfa estrenan arte pintado, y el día tiene horario.
+
+- Orco y elfa pintados, armados por piezas como títeres de papel. Respiran y mueven todo el cuerpo al caminar y al saltar. Los goblins también tienen dibujo nuevo, distinto para machos y hembras.
+- La elfa cambia de cara: parpadea, habla cuando tiene un goblin cerca y se ríe cuando juega. Si el orco la choca, sale empujada como los goblins y se asusta, o se enoja si vuelve a pasar enseguida.
+- Reloj en forma de rueda, de 06:00 a medianoche, con una hora de amanecer y una de atardecer.
+- Las sombras siguen el recorrido del sol, y de noche las proyectan la luna y la fogata.
+- Fogata frente a la cabaña del orco, que se enciende a las 18:00.
+- Base iluminada en la puerta de la cabaña para irse a dormir. La elfa también vuelve ahí de noche.
+- Los conejos se esconden al anochecer y a partir de las 20:00 aparecen lobos.
+- Construcción por casilleros, con aviso en verde o rojo y botones para confirmar en el celular.
+- Goblins, bebés y elfa se detienen cuando algo les corta el paso, en vez de seguir empujando.
+- Opción para quitar el borde blanco de los personajes, en Opciones > Graphics.
+
+| | |
+|---|---|
+| ![La elfa juega con un conejo](capturas/v0.2.0-alpha/02-elfa.png) | ![El orco choca a la elfa](capturas/v0.2.0-alpha/03-choque.png) |
+| La elfa juega con un conejo | El orco la choca y ella se queja |
+| ![Fogata y base encendidas de noche](capturas/v0.2.0-alpha/04-fogata.png) | ![Almacén por construir, en verde](capturas/v0.2.0-alpha/05-construir.png) |
+| De noche, la fogata y la base para dormir | Un almacén en un lugar permitido |
+| ![Construcción en rojo con controles táctiles](capturas/v0.2.0-alpha/06-movil.png) | |
+| En el celular, un lugar demasiado cerca de un árbol | |
+
+Problemas conocidos:
+
+- Los lobos merodean, pero todavía no atacan a nadie por su cuenta.
+- Los edificios, los árboles y los animales siguen con arte provisorio.
+- Sigue pendiente lo que ya faltaba en la 0.1.0: guardar la partida, el sonido, el secadero, los goblins nuevos por cabaña y el ajuste del tributo.
+- No está medido el rendimiento en celulares.
 
 ### 0.1.0-alpha (diciembre de 2026)
 
