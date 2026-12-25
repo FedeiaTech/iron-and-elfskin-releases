@@ -4,7 +4,7 @@ Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.1.5-alpha](capturas/v0.1.5-alpha/01-aldea.png)
+![Aldea en la versión 0.1.6-alpha](capturas/v0.1.6-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.1.5-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.1.5-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.1.6-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.1.6-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -25,10 +25,11 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 
 - Haz clic en un árbol, un arbusto de bayas o un animal y el goblin libre más cercano va a trabajar.
 - Lo que juntan los goblins entra al inventario cuando lo dejan en el almacén.
+- Al hacer clic en el almacén se abre una ventana con todo lo guardado.
 - Los goblins a veces se duermen o se quedan charlando con la elfa. El grito del orco los pone a trabajar de nuevo.
 - Al hacer clic en un goblin se abre su panel. La flecha lo manda a un lugar o a una tarea concreta. El corazón lo empareja con un goblin del otro sexo: se encuentran bajo un corazón y al día siguiente nace un bebé, que a la mañana siguiente ya es adulto.
 - Al atardecer los goblins terminan lo que estaban haciendo y vuelven a la choza.
-- A las 22:00 el orco empieza a cansarse y se enciende una base en la puerta de su cabaña. Písala para terminar el día. Si a medianoche está lejos, duerme mal donde lo agarre el sueño.
+- A las 22:00 el orco empieza a cansarse y aparece una marca de luz en la puerta de su cabaña. Písala para terminar el día. Si a medianoche está lejos, duerme mal donde lo agarre el sueño.
 - Al construir, el edificio ocupa varios casilleros. En verde se puede, en rojo hay algo demasiado cerca.
 - Al hacer clic en un taller se abre su panel. Ahí eliges qué fabricar: una vez, cinco o sin parar. Los materiales salen del almacén y un goblin lleva el resultado de vuelta.
 - Con una escuela construida, el panel de cada goblin permite mandarlo a estudiar. Pasa un día entero sin trabajar y vuelve con un oficio.
@@ -70,6 +71,43 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 Los controles táctiles aparecen solos en el celular. En PC se pueden activar desde Opciones > Controls.
 
 ## Versiones
+
+### 0.1.6-alpha (25 de diciembre de 2026)
+
+Los goblins y los árboles pasan a ser pintados, y los goblins se mueven según lo que están haciendo.
+
+Goblins:
+
+- Dibujo pintado nuevo para el macho y la hembra, un tercio más grandes que antes.
+- Talan, pican, martillan, recolectan y cazan con movimientos propios. También charlan, cortejan, se marean con un empujón y se acuestan a dormir.
+- Llevan en las manos lo que van a guardar.
+
+Mundo:
+
+- Árboles pintados que cambian según la zona: abedules, robles, pinos y árboles secos, con hojas y ramas en el suelo.
+- Un segundo puente, roto. Por ahora no se puede cruzar ni reparar.
+- Los charcos de barro se unen entre sí y se deshacen al tocar el agua.
+- La marca que indica dónde ir a dormir es ahora una elipse de rayos con humo, que se abre y desaparece al llegar.
+
+Interfaz:
+
+- Clic en el almacén para ver los recursos en una ventana, con un ícono y un número cada uno. El botón "i" los ordena por tipo o los junta.
+
+| | |
+|---|---|
+| ![Goblin que lleva leña y otro dormido](capturas/v0.1.6-alpha/02-goblins.png) | ![Bosque de pinos sobre una colina](capturas/v0.1.6-alpha/03-bosque.png) |
+| Un goblin lleva leña y otro duerme al lado del árbol | Pinos sobre una colina |
+| ![Ventana del almacén](capturas/v0.1.6-alpha/04-almacen.png) | |
+| La ventana del almacén, con recursos cargados para la captura | |
+
+Problemas conocidos:
+
+- No se probó en celulares: falta medir el rendimiento y revisar los paneles con pantalla táctil.
+- Los goblins trabajan sin herramientas en la mano, salvo la lanza.
+- Los bebés goblin, los animales, los arbustos, las rocas y los talleres siguen con arte provisorio.
+- El ritmo de la partida no está ajustado: con cuatro goblins cuesta llegar a los edificios avanzados.
+- Los lobos merodean de noche, pero no atacan.
+- No se puede guardar la partida.
 
 ### 0.1.5-alpha (25 de diciembre de 2026)
 
