@@ -74,11 +74,19 @@ Los controles táctiles aparecen solos en el celular. En PC se pueden activar de
 
 ### 0.1.7-alpha (25 de diciembre de 2026)
 
-Versión chica: la elfa ahora se ve de espaldas cuando se aleja.
+La elfa se ve de espaldas cuando se aleja, y el juego pide menos al celular. Los archivos se reemplazaron el mismo día con las mejoras de rendimiento: si descargaste la 0.1.7 antes, vuelve a bajarla.
+
+Elfa:
 
 - Dibujo nuevo de la elfa vista desde atrás, para cuando camina hacia arriba en la pantalla o en diagonal.
 - Al caminar de espaldas, el cabello alterna entre dos dibujos al ritmo de los pasos.
 - Vuelve a mostrar la cara cuando se detiene, charla, juega o la choca el orco.
+
+Rendimiento y gráficos:
+
+- Nueva opción de calidad en Opciones > Graphics: Low, Medium y High. En el celular empieza en Medium. Low quita las sombras y es la más rápida.
+- El juego calcula menos cosas en cada cuadro, en todas las calidades.
+- Ahora se ve el borde blanco de los personajes. Antes la opción estaba activada, pero el borde tenía ancho cero.
 
 | | |
 |---|---|
@@ -88,7 +96,7 @@ Versión chica: la elfa ahora se ve de espaldas cuando se aleja.
 Problemas conocidos:
 
 - El orco y los goblins todavía no tienen dibujo de espaldas.
-- Sigue pendiente todo lo que faltaba en la 0.1.6: la prueba en celulares, las herramientas en la mano, el ajuste del ritmo, el ataque de los lobos, guardar la partida y el arte provisorio.
+- Sigue pendiente todo lo que faltaba en la 0.1.6: medir el rendimiento en distintos celulares, las herramientas en la mano, el ajuste del ritmo, el ataque de los lobos, guardar la partida y el arte provisorio.
 
 ### 0.1.6-alpha (25 de diciembre de 2026)
 
