@@ -4,7 +4,7 @@ Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.1.7-alpha](capturas/v0.1.7-alpha/01-aldea.png)
+![Aldea en la versión 0.1.8-alpha](capturas/v0.1.8-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.1.7-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.1.7-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.1.8-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.1.8-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -71,6 +71,27 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 Los controles táctiles aparecen solos en el celular. En PC se pueden activar desde Opciones > Controls.
 
 ## Versiones
+
+### 0.1.8-alpha (25 de diciembre de 2026)
+
+El orco gana expresiones y se ve de espaldas cuando se aleja, como la elfa.
+
+- Dibujo nuevo del orco visto desde atrás, para cuando camina hacia arriba en la pantalla o en diagonal. Si se queda quieto, vuelve a mirar a la cámara.
+- Parpadea cada tantos segundos. Después de las 22:00, cuando está cansado, lo hace más lento y más seguido.
+- Al gritar abre la boca y aprieta los ojos.
+- Al dar una orden abre la boca un momento.
+
+| | |
+|---|---|
+| ![El orco camina de espaldas](capturas/v0.1.8-alpha/02-orco-espalda.png) | ![El orco camina de frente](capturas/v0.1.8-alpha/03-orco-frente.png) |
+| El orco se aleja | El orco vuelve |
+| ![El orco les grita a los goblins](capturas/v0.1.8-alpha/04-orco-grito.png) | |
+| El grito del orco | |
+
+Problemas conocidos:
+
+- Los goblins todavía no tienen dibujo de espaldas.
+- Sigue pendiente lo que faltaba en las versiones anteriores: medir el rendimiento en distintos celulares, las herramientas en la mano, el ajuste del ritmo, el ataque de los lobos, guardar la partida y el arte provisorio.
 
 ### 0.1.7-alpha (25 de diciembre de 2026)
 
