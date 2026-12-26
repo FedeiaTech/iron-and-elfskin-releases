@@ -4,7 +4,7 @@ Juego de estrategia en tiempo real y gestión de recursos, en 3D isométrico con
 
 Este repositorio publica las versiones jugables y guarda capturas de cada una, para comparar cómo cambia el juego de una versión a otra. El código fuente está en un repositorio privado.
 
-![Aldea en la versión 0.1.6-alpha](capturas/v0.1.6-alpha/01-aldea.png)
+![Aldea en la versión 0.1.7-alpha](capturas/v0.1.7-alpha/01-aldea.png)
 
 ## Descargas
 
@@ -12,8 +12,8 @@ Las descargas están en la sección [Releases](../../releases).
 
 | Plataforma | Archivo | Requisitos |
 |---|---|---|
-| Windows | `IronAndElfskin-0.1.6-alpha-windows.exe` | Windows de 64 bits |
-| Android | `IronAndElfskin-0.1.6-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
+| Windows | `IronAndElfskin-0.1.7-alpha-windows.exe` | Windows de 64 bits |
+| Android | `IronAndElfskin-0.1.7-alpha.apk` | Android 7 o superior, 64 bits (arm64) |
 
 En Windows el ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. Para abrirlo, pulsa "Más información" y luego "Ejecutar de todas formas".
 
@@ -71,6 +71,24 @@ El orco no da órdenes desde lejos. Tiene que estar cerca de lo que quiere que h
 Los controles táctiles aparecen solos en el celular. En PC se pueden activar desde Opciones > Controls.
 
 ## Versiones
+
+### 0.1.7-alpha (25 de diciembre de 2026)
+
+Versión chica: la elfa ahora se ve de espaldas cuando se aleja.
+
+- Dibujo nuevo de la elfa vista desde atrás, para cuando camina hacia arriba en la pantalla o en diagonal.
+- Al caminar de espaldas, el cabello alterna entre dos dibujos al ritmo de los pasos.
+- Vuelve a mostrar la cara cuando se detiene, charla, juega o la choca el orco.
+
+| | |
+|---|---|
+| ![La elfa camina de espaldas](capturas/v0.1.7-alpha/02-elfa-espalda.png) | ![La elfa camina de frente](capturas/v0.1.7-alpha/03-elfa-frente.png) |
+| La elfa se aleja | La elfa vuelve |
+
+Problemas conocidos:
+
+- El orco y los goblins todavía no tienen dibujo de espaldas.
+- Sigue pendiente todo lo que faltaba en la 0.1.6: la prueba en celulares, las herramientas en la mano, el ajuste del ritmo, el ataque de los lobos, guardar la partida y el arte provisorio.
 
 ### 0.1.6-alpha (25 de diciembre de 2026)
 
